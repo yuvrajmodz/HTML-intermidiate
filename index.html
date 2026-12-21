@@ -1,0 +1,170 @@
+<!DOCTYPE html> <!-- Declares an HTML5 document -->
+<html lang="en"> <!-- Defines the document language -->
+<head> <!-- Starts the head section -->
+    <meta charset="UTF-8"> <!-- Defines character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adjusts page to screen width -->
+    <meta name="description" content="HTML Intermediate Tutorial"> <!-- Defines page description -->
+    <title>HTML Intermediate</title> <!-- Sets the browser tab title -->
+</head> <!-- Ends the head section -->
+<body> <!-- Starts the visible webpage content -->
+
+    <div id="header"> <!-- Creates a container with a unique ID -->
+        <h1>Fable Technologies</h1> <!-- Displays the company name -->
+        <p>Learn <span>Programming</span> With Us.</p> <!-- Groups specific inline text -->
+    </div> <!-- Ends the header container -->
+
+    <hr> <!-- Separates the content -->
+
+    <div class="navigation"> <!-- Creates a container with a class name -->
+        <a href="#courses">Courses</a> <!-- Links to the courses section -->
+        <a href="#students">Students</a> <!-- Links to the students section -->
+        <a href="#register">Registration</a> <!-- Links to the registration form -->
+    </div> <!-- Ends the navigation container -->
+
+    <hr> <!-- Creates a horizontal separator -->
+
+    <div id="courses"> <!-- Starts the courses container -->
+        <h2>Our Courses</h2> <!-- Displays the section heading -->
+
+        <div class="course"> <!-- Groups information about one course -->
+            <h3>HTML Development</h3> <!-- Displays the course name -->
+            <p>Duration: <span>15 Days</span></p> <!-- Groups the course duration -->
+            <p>Price: <span>₹999</span></p> <!-- Groups the course price -->
+        </div> <!-- Ends the first course container -->
+
+        <div class="course"> <!-- Reuses the same class name -->
+            <h3>CSS Development</h3> <!-- Displays another course name -->
+            <p>Duration: <span>20 Days</span></p> <!-- Displays the course duration -->
+            <p>Price: <span>₹1499</span></p> <!-- Displays the course price -->
+        </div> <!-- Ends the second course container -->
+    </div> <!-- Ends the courses container -->
+
+    <hr> <!-- Separates the next section -->
+
+    <h2>Programming Languages</h2> <!-- Creates a description list heading -->
+
+    <dl> <!-- Starts a description list -->
+        <dt>HTML</dt> <!-- Defines a term -->
+        <dd>Creates the structure of a webpage.</dd> <!-- Describes the term -->
+        <dt>CSS</dt> <!-- Defines another term -->
+        <dd>Controls the appearance of a webpage.</dd> <!-- Describes CSS -->
+        <dt>JavaScript</dt> <!-- Defines the third term -->
+        <dd>Adds interactive features to a webpage.</dd> <!-- Describes JavaScript -->
+    </dl> <!-- Ends the description list -->
+
+    <hr> <!-- Adds a horizontal separator -->
+
+    <div id="students"> <!-- Creates a student information container -->
+        <h2>Student Records</h2> <!-- Displays the table section heading -->
+
+        <table> <!-- Starts an HTML table -->
+            <caption>Student Examination Results</caption> <!-- Defines the table title -->
+            <thead> <!-- Groups the table header rows -->
+                <tr> <!-- Creates a table row -->
+                    <th scope="col">Roll No.</th> <!-- Defines a column heading -->
+                    <th scope="col">Student Name</th> <!-- Defines the name heading -->
+                    <th scope="col">Course</th> <!-- Defines the course heading -->
+                    <th scope="col">Marks</th> <!-- Defines the marks heading -->
+                </tr> <!-- Ends the header row -->
+            </thead> <!-- Ends the table header -->
+
+            <tbody> <!-- Groups the main table data -->
+                <tr> <!-- Creates the first data row -->
+                    <td>101</td> <!-- Displays the roll number -->
+                    <td>Rahul</td> <!-- Displays the student name -->
+                    <td rowspan="2">HTML</td> <!-- Merges two rows vertically -->
+                    <td>95</td> <!-- Displays the marks -->
+                </tr> <!-- Ends the first data row -->
+                <tr> <!-- Creates the second data row -->
+                    <td>102</td> <!-- Displays another roll number -->
+                    <td>Priya</td> <!-- Displays another student name -->
+                    <td>90</td> <!-- Displays the marks -->
+                </tr> <!-- Ends the second data row -->
+                <tr> <!-- Creates the third data row -->
+                    <td>103</td> <!-- Displays the roll number -->
+                    <td>Aman</td> <!-- Displays the student name -->
+                    <td>CSS</td> <!-- Displays the course name -->
+                    <td>85</td> <!-- Displays the marks -->
+                </tr> <!-- Ends the third data row -->
+            </tbody> <!-- Ends the main table data -->
+
+            <tfoot> <!-- Groups the table summary rows -->
+                <tr> <!-- Creates a summary row -->
+                    <th colspan="3">Total Marks</th> <!-- Merges three columns horizontally -->
+                    <td>270</td> <!-- Displays the total marks -->
+                </tr> <!-- Ends the summary row -->
+            </tfoot> <!-- Ends the table footer -->
+        </table> <!-- Ends the HTML table -->
+    </div> <!-- Ends the students container -->
+
+    <hr> <!-- Separates the registration section -->
+
+    <div id="register"> <!-- Creates a registration container -->
+        <h2>Student Registration Form</h2> <!-- Displays the form heading -->
+
+        <form action="/register" method="post"> <!-- Sends form data to a backend endpoint -->
+
+            <label for="fullname">Full Name:</label> <!-- Connects a label to an input -->
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required> <!-- Accepts required text -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="email">Email Address:</label> <!-- Labels the email field -->
+            <input type="email" id="email" name="email" placeholder="Enter your email" required> <!-- Checks email format -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="password">Password:</label> <!-- Labels the password field -->
+            <input type="password" id="password" name="password" minlength="8" required> <!-- Hides text and requires eight characters -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="age">Age:</label> <!-- Labels the age field -->
+            <input type="number" id="age" name="age" min="10" max="100"> <!-- Accepts numbers within a range -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="phone">Phone Number:</label> <!-- Labels the phone field -->
+            <input type="tel" id="phone" name="phone" maxlength="10"> <!-- Limits input to ten characters -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="dob">Date of Birth:</label> <!-- Labels the date field -->
+            <input type="date" id="dob" name="dob"> <!-- Creates a date picker -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <p>Select Gender:</p> <!-- Displays the radio group heading -->
+            <input type="radio" id="male" name="gender" value="male"> <!-- Creates a radio option -->
+            <label for="male">Male</label> <!-- Labels the first option -->
+            <input type="radio" id="female" name="gender" value="female"> <!-- Shares the same radio group -->
+            <label for="female">Female</label> <!-- Labels the second option -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="course">Select Course:</label> <!-- Labels the dropdown menu -->
+            <select id="course" name="course" required> <!-- Creates a required dropdown -->
+                <option value="">Choose a Course</option> <!-- Creates the default empty option -->
+                <option value="html">HTML</option> <!-- Adds an HTML option -->
+                <option value="css">CSS</option> <!-- Adds a CSS option -->
+                <option value="javascript">JavaScript</option> <!-- Adds a JavaScript option -->
+            </select> <!-- Ends the dropdown menu -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <label for="message">Your Message:</label> <!-- Labels the multiline input -->
+            <br> <!-- Moves the input to a new line -->
+            <textarea id="message" name="message" rows="4" cols="30" placeholder="Write here"></textarea> <!-- Accepts multiline text -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <input type="checkbox" id="terms" name="terms" required> <!-- Creates a required checkbox -->
+            <label for="terms">I accept the Terms and Conditions.</label> <!-- Labels the checkbox -->
+            <br><br> <!-- Adds two line breaks -->
+
+            <button type="submit">Register Now</button> <!-- Submits the form to the backend -->
+            <button type="reset">Reset Form</button> <!-- Restores default form values -->
+
+        </form> <!-- Ends the form; registration requires a backend -->
+    </div> <!-- Ends the registration container -->
+
+    <hr> <!-- Creates the final separator -->
+
+    <div id="footer"> <!-- Creates a footer container -->
+        <p>&copy; 2026 Fable Technologies</p> <!-- Displays copyright information -->
+        <a href="#header">Back to Top</a> <!-- Navigates to the header -->
+    </div> <!-- Ends the footer container -->
+
+</body> <!-- Ends the visible webpage content -->
+</html> <!-- Ends the HTML document -->
